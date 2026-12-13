@@ -5,8 +5,55 @@
 #include "FonctionsProg.h"
 
 using namespace std;
+void EstimationAbonnement()
+{
+    const float abonnementA = 2.0f;
+    const float tarifAppelA = 0.3f;
+    const float tarifSmsA = 0.1f;
+    const float abonnementB = 4.0f;
+    const float tarifAppelB = 0.2f;
+    const float tarifSmsB = 0.088f;
 
-void EstimationAbonnement() {}
+    int dureeAppel;
+    int nombreSms;
+    float coutA;
+    float coutB;
+    char reponse = 'O';
+
+    while (reponse == 'O')
+    {
+        cout << "Bienvenue dans l'estimateur de forfait" << endl;
+        cout << "Duree d'appel par mois (en minutes): ";
+        cin >> dureeAppel;
+        cout << "Nombre de SMS envoyes par mois: ";
+        cin >> nombreSms;
+
+        cout << fixed << setprecision(2);
+        coutA = abonnementA + (dureeAppel * tarifAppelA) + (nombreSms * tarifSmsA);
+        coutB = abonnementB + (dureeAppel * tarifAppelB) + (nombreSms * tarifSmsB);
+
+        float coutAppelsA = dureeAppel * tarifAppelA;
+        float coutSmsA = nombreSms * tarifSmsA;
+        float pourcentAppelsA = coutAppelsA / coutA * 100;
+        float pourcentSmsA = coutSmsA / coutA * 100;
+
+        float coutAppelsB = dureeAppel * tarifAppelB;
+        float coutSmsB = nombreSms * tarifSmsB;
+        float pourcentAppelsB = coutAppelsB / coutB * 100;
+        float pourcentSmsB = coutSmsB / coutB * 100;
+
+        cout << "Le cout du forfait A est : " << coutA << " EUR" << endl;
+        cout << "Le cout du forfait B est : " << coutB << " EUR" << endl;
+
+        cout << left << setw(12) << "Forfaits" << right << setw(12) << "Forfait A" << setw(12) << "Forfait B" << endl;
+        cout << left << setw(12) << "Cout (EUR)" << right << setw(12) << coutA << setw(12) << coutB << endl;
+        cout << defaultfloat << setprecision(2);
+        cout << left << setw(12) << "Appels (%)" << right << setw(12) << pourcentAppelsA << setw(12) << pourcentAppelsB << endl;
+        cout << left << setw(12) << "Sms (%)" << right << setw(12) << pourcentSmsA << setw(12) << pourcentSmsB << endl;
+        cout << "Voulez vous recommencer (O/N) ?  ";
+        cin >> reponse;
+    }
+}
 void CalculCaisse() {}
 void AfficheCodeAscii() {}
 void TableAscii() {}
