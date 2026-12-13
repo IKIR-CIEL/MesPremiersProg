@@ -167,7 +167,7 @@ void TriangleEtoiles()
     for (int ligne = 1; ligne <= tailleTriangle; ++ligne)
     {
         for (int colonne = 1; colonne <= ligne; ++colonne)
-        {
+        { 
             cout << "*";
         }
         cout << endl;
