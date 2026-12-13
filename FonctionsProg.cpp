@@ -54,7 +54,34 @@ void EstimationAbonnement()
         cin >> reponse;
     }
 }
-void CalculCaisse() {}
+void CalculCaisse()
+{
+    int nbPieces1c, nbPieces2c, nbPieces5c, nbPieces10c;
+    int nbPieces20c, nbPieces50c, nbPieces1Eur, nbPieces2Eur;
+    int montantTotal; // en centimes
+
+    cout << "Bienvenue dans votre caisse virtuelle !" << endl;
+    cout << "Entrez le nombre de piece de 1 centime : ";
+    cin >> nbPieces1c;
+    cout << "Entrez le nombre de piece de 2 centimes : ";
+    cin >> nbPieces2c;
+    cout << "Entrez le nombre de piece de 5 centimes : ";
+    cin >> nbPieces5c;
+    cout << "Entrez le nombre de piece de 10 centimes : ";
+    cin >> nbPieces10c;
+    cout << "Entrez le nombre de piece de 20 centimes : ";
+    cin >> nbPieces20c;
+    cout << "Entrez le nombre de piece de 50 centimes : ";
+    cin >> nbPieces50c;
+    cout << "Entrez le nombre de piece de 1 euro : ";
+    cin >> nbPieces1Eur;
+    cout << "Entrez le nombre de piece de 2 euros : ";
+    cin >> nbPieces2Eur;
+
+    montantTotal = nbPieces1c * 1 + nbPieces2c * 2 + nbPieces5c * 5 + nbPieces10c * 10
+        + nbPieces20c * 20 + nbPieces50c * 50 + nbPieces1Eur * 100 + nbPieces2Eur * 200;
+    cout << fixed << setprecision(2) << "Le montant total est de " << montantTotal / 100.0 << " EUR" << endl;
+}
 void AfficheCodeAscii() {}
 void TableAscii() {}
 void TailleVariables() {}
