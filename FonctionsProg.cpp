@@ -96,7 +96,26 @@ void AfficheCodeAscii()
 
     cout << dec << nouppercase;   // on remet l'affichage normal
 }
-void TableAscii() {}
+void TableAscii()
+{
+    cout << "Caractere | Decimal | Hexadecimal" << endl;
+    cout << "-----------------------------------" << endl;
+
+    for (char codeAscii = 32; codeAscii <= 127; ++codeAscii)
+    {
+        cout << "    " << codeAscii << "     |   "
+            << dec << setw(3) << static_cast<int>(codeAscii) << "   |     "
+            << hex << uppercase << setw(2) << setfill('0')
+            << static_cast<int>(codeAscii) << setfill(' ') << endl;
+
+        if (codeAscii == 127)
+        {
+            break;
+        }
+    }
+
+    cout << dec << nouppercase << setfill(' ');   // on remet l'affichage normal
+}
 void TailleVariables() {}
 void JeuDevinette() {}
 void TriangleEtoiles() {}
