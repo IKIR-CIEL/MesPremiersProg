@@ -116,6 +116,14 @@ void TableAscii()
 
     cout << dec << nouppercase << setfill(' ');   // on remet l'affichage normal
 }
-void TailleVariables() {}
+void TailleVariables()
+{
+    cout << "Taille en octets des types de variables en C++ :" << endl;
+    cout << "char   : " << sizeof(char) << " octet(s)" << endl;
+    cout << "bool   : " << sizeof(bool) << " octet(s)" << endl;
+    cout << "int    : " << sizeof(int) << " octet(s)" << endl;
+    cout << "float  : " << sizeof(float) << " octet(s)" << endl;
+    cout << "double : " << sizeof(double) << " octet(s)" << endl;
+}
 void JeuDevinette() {}
 void TriangleEtoiles() {}
