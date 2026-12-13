@@ -23,14 +23,44 @@ DEBUT
   Tant que choix <> 0
 FIN
 */
-
 #include <iostream>
+#include "FonctionsProg.h"
+
+using namespace std;
 
 int main()
 {
-    std::cout << "Hello World!\n";
-}
+    int choix;
+    do
+    {
+        cout << endl;
+        cout << "1. Estimation du cout d'un abonnement" << endl;
+        cout << "2. Calcul de caisse" << endl;
+        cout << "3. Code ASCII d'un caractere" << endl;
+        cout << "4. Table des codes ASCII" << endl;
+        cout << "5. Taille des variables" << endl;
+        cout << "6. Jeu de devinette" << endl;
+        cout << "7. Triangle d'etoiles" << endl;
+        cout << "0. Quitter" << endl;
+        cout << "Votre choix : ";
+        cin >> choix;
 
+        switch (choix)
+        {
+        case 1: EstimationAbonnement(); break;
+        case 2: CalculCaisse(); break;
+        case 3: AfficheCodeAscii(); break;
+        case 4: TableAscii(); break;
+        case 5: TailleVariables(); break;
+        case 6: JeuDevinette(); break;
+        case 7: TriangleEtoiles(); break;
+        case 0: cout << "Au revoir" << endl; break;
+        default: cout << "Choix inexistant" << endl;
+        }
+    } while (choix != 0);
+
+    return 0;
+}
 
 // Exécuter le programme : Ctrl+F5 ou menu Déboguer > Exécuter sans débogage
 // Déboguer le programme : F5 ou menu Déboguer > Démarrer le débogage
