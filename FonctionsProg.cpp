@@ -157,4 +157,19 @@ void JeuDevinette()
         }
     } while (proposition != nombreSecret);
 }
-void TriangleEtoiles() {}
+void TriangleEtoiles()
+{
+    int tailleTriangle = 0;
+
+    cout << "Choisissez la taille du triangle : ";
+    cin >> tailleTriangle;
+
+    for (int ligne = 1; ligne <= tailleTriangle; ++ligne)
+    {
+        for (int colonne = 1; colonne <= ligne; ++colonne)
+        {
+            cout << "*";
+        }
+        cout << endl;
+    }
+}
