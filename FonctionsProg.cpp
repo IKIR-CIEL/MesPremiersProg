@@ -125,5 +125,36 @@ void TailleVariables()
     cout << "float  : " << sizeof(float) << " octet(s)" << endl;
     cout << "double : " << sizeof(double) << " octet(s)" << endl;
 }
-void JeuDevinette() {}
+void JeuDevinette()
+{
+    srand(static_cast<unsigned int>(time(nullptr)));
+
+    int borneMax = 0;
+    int nombreSecret = 0;
+    int proposition = 0;
+
+    cout << "Choisissez la valeur maximale (borne superieure) : ";
+    cin >> borneMax;
+
+    nombreSecret = rand() % (borneMax + 1);
+
+    do
+    {
+        cout << "Proposez un nombre : ";
+        cin >> proposition;
+
+        if (proposition < nombreSecret)
+        {
+            cout << "C'est plus grand !" << endl;
+        }
+        else if (proposition > nombreSecret)
+        {
+            cout << "C'est plus petit !" << endl;
+        }
+        else
+        {
+            cout << "Bravo, vous avez trouve le nombre mystere (" << nombreSecret << ") !" << endl;
+        }
+    } while (proposition != nombreSecret);
+}
 void TriangleEtoiles() {}
