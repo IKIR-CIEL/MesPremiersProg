@@ -82,7 +82,20 @@ void CalculCaisse()
         + nbPieces20c * 20 + nbPieces50c * 50 + nbPieces1Eur * 100 + nbPieces2Eur * 200;
     cout << fixed << setprecision(2) << "Le montant total est de " << montantTotal / 100.0 << " EUR" << endl;
 }
-void AfficheCodeAscii() {}
+void AfficheCodeAscii()
+{
+    char caractereSaisi;
+
+    cout << "Entrez un caractere : ";
+    cin >> caractereSaisi;
+
+    cout << "Caractere : " << caractereSaisi << endl;
+    cout << "Code ASCII (decimal) : " << dec << static_cast<int>(caractereSaisi) << endl;
+    cout << "Code ASCII (hexadecimal) : " << hex << uppercase
+        << static_cast<int>(caractereSaisi) << endl;
+
+    cout << dec << nouppercase;   // on remet l'affichage normal
+}
 void TableAscii() {}
 void TailleVariables() {}
 void JeuDevinette() {}
