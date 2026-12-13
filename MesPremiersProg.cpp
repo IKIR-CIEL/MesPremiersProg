@@ -1,5 +1,28 @@
-// MesPremiersProg.cpp : Ce fichier contient la fonction 'main'. L'exécution du programme commence et se termine à cet endroit.
-//
+
+// Nom du projet : MesPremiersProg
+// Nom de l'auteur : IKIREZI Nshuti Balqees
+// Date de création : 13/12/2026
+// Résumé : menu regroupant les 7 programmes du TP méthode
+
+/*
+DEBUT
+  Répéter
+    Afficher le menu (7 programmes + 0 pour quitter)
+    Lire choix
+    Selon choix
+      1 : estimation du coût d'un abonnement
+      2 : calcul de caisse
+      3 : affichage d'un caractère et de son code ASCII
+      4 : table des codes ASCII
+      5 : taille des variables
+      6 : jeu de devinette
+      7 : triangle d'étoiles
+      0 : afficher "Au revoir"
+      autre : afficher "Choix inexistant"
+    Fin selon
+  Tant que choix <> 0
+FIN
+*/
 
 #include <iostream>
 
